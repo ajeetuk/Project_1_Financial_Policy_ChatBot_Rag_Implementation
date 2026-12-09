@@ -294,6 +294,8 @@ venv\Scripts\activate.bat
 source venv/bin/activate
 
 # Install dependencies
+pip install langchain-community langchain-core langchain-text-splitters langchain-openai pymupdf chromadb streamlit python-dotenv pyyaml
+
 python -m pip install -r requirements.txt     # or: uv pip install -r requirements.txt
 ```
 
